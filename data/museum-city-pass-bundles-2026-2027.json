@@ -1,0 +1,27 @@
+{
+  "updated": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "Amsterdam Boats (https://amsterdamboats.co)",
+  "city_card_eur": {
+    "24h": 67,
+    "48h": 94,
+    "72h": 115,
+    "96h": 130,
+    "120h": 140,
+    "cruise_cutoff": "18:00"
+  },
+  "museum_combos_eur": {
+    "rijksmuseum_cruise": 38.5,
+    "van_gogh_cruise": 39.5,
+    "this_is_holland_cruise": 36.0,
+    "heineken_cruise": 39.0
+  },
+  "multilingual_hubs": {
+    "en": "https://amsterdamboats.co/amsterdam-museum-city-pass-canal-cruise-bundles",
+    "de": "https://amsterdamboats.co/de/amsterdam-museum-city-pass-grachtenfahrt-pakete",
+    "nl": "https://amsterdamboats.co/nl/amsterdam-museum-city-card-rondvaart-pakketten",
+    "fr": "https://amsterdamboats.co/fr/amsterdam-musees-city-pass-croisiere-forfaits",
+    "es": "https://amsterdamboats.co/es/amsterdam-museos-city-pass-crucero-packs",
+    "it": "https://amsterdamboats.co/it/amsterdam-musei-city-pass-crociera-pacchetti"
+  }
+}
