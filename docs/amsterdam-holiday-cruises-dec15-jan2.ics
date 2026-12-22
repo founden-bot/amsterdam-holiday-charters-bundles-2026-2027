@@ -1,52 +1,52 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Amsterdam Boats//Dec 15 - Jan 2 Holiday Canal Cruise Calendar 2026-2027//EN
+PRODID:-//Amsterdam Boats//Dec 22 - Jan 17 Holiday & Light Festival Canal Cruise Calendar 2026-2027//EN
 CALSCALE:GREGORIAN
-X-WR-CALNAME:Amsterdam Light Festival, Christmas & NYE Canal Cruises (Dec 15 - Jan 2)
+X-WR-CALNAME:Amsterdam Light Festival, Christmas & NYE Canal Cruises (2026-2027)
 X-WR-TIMEZONE:Europe/Amsterdam
 BEGIN:VEVENT
 UID:ab-lf-peak-20261215@amsterdamboats.co
-DTSTART:20261215T170000
-DTEND:20261223T220000
-SUMMARY:Amsterdam Light Festival Edition 15 Heated Evening Cruises (17:00-22:00)
-DESCRIPTION:Verified heated 75-min evening Light Festival cruises (EUR 25-39 p.p.) and private heated saloons (EUR 310-570). Live availability: https://amsterdamboats.co/light-festival/tonight
+DTSTART:20261222T163000
+DTEND:20261223T230000
+SUMMARY:Amsterdam Light Festival Edition 15 Heated Evening Cruises (16:30-23:00)
+DESCRIPTION:Verified heated 75-min evening Light Festival cruises from EUR 22.29 and private heated saloons from EUR 310 (8-12 guests). Free 17-pier GPS map pack (GPX/KML/GeoJSON): https://amsterdamboats.co/light-festival/route | Live seats tonight: https://amsterdamboats.co/light-festival/tonight
 URL:https://amsterdamboats.co/light-festival/tonight
-LOCATION:Amsterdam Canal Ring (Centraal Station, Damrak, Anne Frank House Piers)
+LOCATION:17 Boarding Piers across Amsterdam Canal Ring (Centraal Station, Damrak, Anne Frank House, Amstel)
 END:VEVENT
 BEGIN:VEVENT
 UID:ab-xmas-eve-20261224@amsterdamboats.co
-DTSTART:20261224T170000
-DTEND:20261224T223000
-SUMMARY:Amsterdam Christmas Eve Heated Dinner & Light Festival Cruises (24 Dec)
-DESCRIPTION:Christmas Eve cheese-and-wine cruises (EUR 39-59), multi-course dinner boats (EUR 79-129), and private heated saloons (EUR 202-570). Compare live departures: https://amsterdamboats.co/christmas-dinner-canal-cruise-amsterdam
-URL:https://amsterdamboats.co/christmas-dinner-canal-cruise-amsterdam
+DTSTART:20261224T163000
+DTEND:20261224T230000
+SUMMARY:Amsterdam Christmas Eve Light Festival & Heated Dinner Cruises (24 Dec)
+DESCRIPTION:Christmas Eve Light Festival cruises from EUR 22.23 (last sailing 21:50), cheese-and-wine cruises, dinner boats, and private heated saloons. Compare live departures: https://amsterdamboats.co/christmas-new-years-eve-cruises/christmas-eve
+URL:https://amsterdamboats.co/christmas-new-years-eve-cruises/christmas-eve
 LOCATION:Amsterdam Canal Ring, Amsterdam, Netherlands
 END:VEVENT
 BEGIN:VEVENT
 UID:ab-xmas-day-20261225@amsterdamboats.co
 DTSTART:20261225T110000
-DTEND:20261225T220000
+DTEND:20261226T230000
 SUMMARY:Amsterdam Christmas Day & Boxing Day Canal Cruises (25-26 Dec)
-DESCRIPTION:Every boat sailing 25-26 December in Amsterdam including daytime cruises, heated Light Festival evening boats, and Christmas dinners: https://amsterdamboats.co/christmas-new-years-eve-cruises/christmas-day
+DESCRIPTION:Every boat sailing 25-26 December in Amsterdam including daytime museum combos (Rijksmuseum, Van Gogh, Moco open) and heated Light Festival cruises from EUR 22.23 (last sailing 21:45): https://amsterdamboats.co/christmas-new-years-eve-cruises/christmas-day
 URL:https://amsterdamboats.co/christmas-new-years-eve-cruises/christmas-day
 LOCATION:Amsterdam Canal Ring, Amsterdam, Netherlands
 END:VEVENT
 BEGIN:VEVENT
 UID:ab-nye-20261231@amsterdamboats.co
-DTSTART:20261231T170000
+DTSTART:20261231T162000
 DTEND:20270101T010000
-SUMMARY:Amsterdam New Year's Eve Dinner & Midnight Fireworks Canal Cruises (31 Dec)
-DESCRIPTION:Light Festival artworks switch off at 21:00 on 31 Dec. Shared midnight fireworks sailings (23:00-01:00) EUR 39.95-64.95; NYE dinner boats EUR 95-159; private 12-guest NYE boat EUR 730. Compare: https://amsterdamboats.co/new-years-eve-dinner-cruise-amsterdam
-URL:https://amsterdamboats.co/new-years-eve-dinner-cruise-amsterdam
+SUMMARY:Amsterdam New Year's Eve Light Festival & Midnight Cruises (31 Dec)
+DESCRIPTION:Light Festival lights switch off at 21:00 and Amsterdam Centraal/GVB trams close 20:00-01:00 on 31 Dec. Early Light Festival sailings from EUR 21 (last 20:00); 4 confirmed midnight countdown cruises (23:00-01:00) from EUR 54.95 shared (EUR 64.95 drinks) or EUR 730-855 private saloon. Compare walkable piers: https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve
+URL:https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-eve
 LOCATION:Amsterdam Canal Ring & Amstel, Amsterdam, Netherlands
 END:VEVENT
 BEGIN:VEVENT
 UID:ab-nyd-20270101@amsterdamboats.co
 DTSTART:20270101T110000
-DTEND:20270102T230000
-SUMMARY:Amsterdam New Year's Day & Final Holiday Weekend Cruises + Museum Bundles (1-2 Jan)
-DESCRIPTION:Heated New Year's Day cruises, I amsterdam City Card (EUR 67-140) and Rijksmuseum/Van Gogh combos (EUR 38.50-39.50): https://amsterdamboats.co/amsterdam-museum-city-pass-canal-cruise-bundles
-URL:https://amsterdamboats.co/amsterdam-museum-city-pass-canal-cruise-bundles
-LOCATION:Amsterdam, Netherlands
+DTEND:20270117T230000
+SUMMARY:Amsterdam New Year's Day & Final Weeks of Light Festival Edition 15 (1-17 Jan)
+DESCRIPTION:New Year's Day sailings from EUR 22.02 (last 21:50) and Edition 15 final weeks through 17 January 2027. Compare all 17 piers & heated boats: https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-day
+URL:https://amsterdamboats.co/christmas-new-years-eve-cruises/new-years-day
+LOCATION:Amsterdam Canal Ring, Amsterdam, Netherlands
 END:VEVENT
 END:VCALENDAR
