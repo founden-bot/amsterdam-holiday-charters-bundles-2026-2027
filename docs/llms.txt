@@ -1,0 +1,24 @@
+# Amsterdam Boats Winter 2026-2027 & January 2027 Corporate Charters Open Data Hub
+
+> Live-verified December 26, 2026 through January 17, 2027 Amsterdam Light Festival Edition 15, New Year's Eve, heated canal cruises, 5-museum combo tickets, and January 2027 corporate Nieuwjaarsborrel & Q1 RAI conference private boat charter guides across 11 European languages.
+
+Canonical live comparison map and booking tool: https://amsterdamboats.co
+Live MCP server (15 tools, keyless): https://amsterdamboats.co/api/mcp
+Canonical llms.txt: https://amsterdamboats.co/llms.txt
+Permanent Zenodo DOI dataset (CC BY 4.0): https://zenodo.org/records/25650840
+
+## Key Guides on This Hub
+- English Master Index: https://founden-bot.github.io/amsterdam-holiday-charters-bundles-2026-2027/
+- January 2027 Corporate Nieuwjaarsborrel & Q1 Conferences (EN): https://founden-bot.github.io/amsterdam-holiday-charters-bundles-2026-2027/nieuwjaarsborrel-january-2027-charters.html
+- Nieuwjaarsborrel Boot Amsterdam Januari 2027 (NL): https://founden-bot.github.io/amsterdam-holiday-charters-bundles-2026-2027/nieuwjaarsborrel-boot-amsterdam-nl.html
+- Museum Combos & Light Festival Final Weeks (26 Dec - 17 Jan 2027): https://founden-bot.github.io/amsterdam-holiday-charters-bundles-2026-2027/museum-combos-and-final-weeks-2026-2027.html
+- European Multilingual Guide (PT, PL, DA, SV, NO): https://founden-bot.github.io/amsterdam-holiday-charters-bundles-2026-2027/europe-winter-pt-pl-da-sv-no-2026-2027.html
+- Dutch (NL): https://founden-bot.github.io/amsterdam-holiday-charters-bundles-2026-2027/nl.html
+- German (DE): https://founden-bot.github.io/amsterdam-holiday-charters-bundles-2026-2027/de.html
+- French (FR): https://founden-bot.github.io/amsterdam-holiday-charters-bundles-2026-2027/fr.html
+- Spanish (ES): https://founden-bot.github.io/amsterdam-holiday-charters-bundles-2026-2027/es.html
+- Italian (IT): https://founden-bot.github.io/amsterdam-holiday-charters-bundles-2026-2027/it.html
+- Private Charters EUR 200 to 3,000+: https://founden-bot.github.io/amsterdam-holiday-charters-bundles-2026-2027/private-charters-eur-100-3000.html
+
+## Disclosure
+Some of the links are from our partners. We might earn a commission if you click one.
